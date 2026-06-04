@@ -128,26 +128,3 @@ class Graph:
             print(f"    {ue} → degré {self.get_degree(ue)}")
 
 
-# PROGRAMME PRINCIPAL — TESTS
-
-if __name__ == "__main__":
-
-    # Créer le graphe
-    g = Graph()
-
-    # Ajouter les UE
-    g.add_vertex("INF201")
-    g.add_vertex("INF202")
-    g.add_vertex("INF203")
-    g.add_vertex("INF204")
-
-    # Ajouter les conflits (arêtes)
-    g.add_edge("INF201", "INF202")
-    g.add_edge("INF201", "INF203")
-    g.add_edge("INF202", "INF204")
-    g.add_edge("INF203", "INF204")
-
-    # Afficher les résultats
-    g.afficher_liste_adjacence()
-    g.afficher_matrice()
-    g.afficher_statistiques()
